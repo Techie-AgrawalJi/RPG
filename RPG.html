@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG - Dragon Repeller</title>
+</head>
+<link rel="stylesheet" href="styles.css">
+<body>
+    <div id="game">
+        <div id="stats">
+            <span class="stat">XP: <strong> <span id="xpText">0</span> </strong></span>
+            <span class="stat">Health: <strong> <span id="healthText">100</span> </strong></span>
+            <span class="stat">Gold: <strong> <span id="goldText">50</span> </strong></span>
+        </div>
+        <div id="controls">
+            <button id="button1">Go to store</button>
+            <button id="button2">Go to cave</button>
+            <button id="button3">Fight dragon</button>
+        </div>
+        <div id="howToPlay" aria-label="How to play">
+            <h2>How to Play</h2>
+            <p>1. Start in town. Choose Store, Cave, or Dragon.</p>
+            <p>2. In Store, spend gold to buy health and better weapons.</p>
+            <p>3. In Cave, fight monsters to earn XP and more gold.</p>
+            <p>4. In battle: Attack, Dodge, or Run. Watch your health.</p>
+            <p>5. Get stronger, then defeat the dragon to win.</p>
+            <p>6. If your health hits 0, you lose and restart.</p>
+        </div>
+        <div id="monsterStats">
+            <span class="stat">Monster Name: <strong><span id="monsterName"></span></strong></span>
+            <span class="stat">Health:<strong><span id="monsterHealth"></span></strong></span>
+        </div>
+        <div id="text">Welcome to Dragon Repeller. You must defeat the dragon that is preventing people from leaving the town. You are in the town square. Where do you want to go? Use the buttons above.</div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
