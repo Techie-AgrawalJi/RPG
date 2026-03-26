@@ -47,7 +47,6 @@ body {
 
 #stats,
 #controls,
-#howToPlay,
 #monsterStats,
 #text {
   border: 1px solid var(--line-soft);
@@ -85,28 +84,6 @@ body {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
   padding: 10px;
-}
-
-#howToPlay {
-  padding: 12px 14px;
-  border-color: rgba(201, 163, 74, 0.2);
-  background: linear-gradient(180deg, rgba(26, 19, 39, 0.9) 0%, rgba(18, 13, 28, 0.92) 100%);
-}
-
-#howToPlay h2 {
-  margin: 0 0 8px;
-  color: var(--gold);
-  font-size: 0.95rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  font-family: "Cinzel", "Times New Roman", Georgia, serif;
-}
-
-#howToPlay p {
-  margin: 4px 0;
-  color: var(--text-muted);
-  font-size: 0.9rem;
-  line-height: 1.4;
 }
 
 button {
@@ -177,4 +154,17 @@ button:focus-visible {
   #text {
     min-height: 160px;
   }
+}
+
+#howToPlay{
+  
+  padding: 10px 14px;
+  border: 1px solid rgba(201, 163, 74, 0.18);
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(90, 59, 135, 0.28) 0%, rgba(48, 31, 74, 0.45) 100%);
+  color: var(--text-main);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
 }
